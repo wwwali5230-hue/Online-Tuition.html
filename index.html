@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tuition | Online Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Smart<span>Tuition</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#" class="btn-signin" onclick="openSignInModal()">Sign In</a></li>
+            <li><a href="#" class="btn-login" onclick="openSignInModal()">Login</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master Your Studies <br> From Home</h1>
+            <p>Expert tutors, interactive classes, and personalized learning plans.</p>
+            <a href="#courses" class="cta-button">Explore Courses</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-box">
+            <i class="fas fa-laptop"></i>
+            <h3>Online Classes</h3>
+            <p>Learn anywhere, anytime with live video sessions.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Expert Tutors</h3>
+            <p>Learn from top-rated teachers from around the world.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-clock"></i>
+            <h3>Flexible Timing</h3>
+            <p>Schedule your classes according to your convenience.</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <h2>Our Popular Courses</h2>
+        <div class="course-grid">
+            <!-- Mathematics -->
+            <div class="course-card">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=500&auto=format&fit=crop&q=60');"></div>
+                <h3>Mathematics</h3>
+                <p>Algebra, Calculus, Geometry</p>
+                <button class="enroll-btn" onclick="showClassDetails('Mathematics')">Enroll Now</button>
+            </div>
+            
+            <!-- Science -->
+            <div class="course-card">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=500&auto=format&fit=crop&q=60');"></div>
+                <h3>Science</h3>
+                <p>Physics, Chemistry, Biology</p>
+                <button class="enroll-btn" onclick="showClassDetails('Science')">Enroll Now</button>
+            </div>
+            
+            <!-- English -->
+            <div class="course-card">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=500&auto=format&fit=crop&q=60');"></div>
+                <h3>English</h3>
+                <p>Grammar, Literature, Writing</p>
+                <button class="enroll-btn" onclick="showClassDetails('English')">Enroll Now</button>
+            </div>
+
+            <!-- Computer Basics -->
+            <div class="course-card">
+                <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&auto=format&fit=crop&q=60');"></div>
+                <h3>Computer Basics</h3>
+                <p>MS Office, Internet, Typing</p>
+                <button class="enroll-btn" onclick="showClassDetails('Computer Basics')">Enroll Now</button>
+            </div>
+
+            <!-- Holy Quran -->
+            <div class="course-card">
+                <div class="course-img" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pZL2t671zy5rqUrSdUKKXvC1WXR2yrmP8g&s);"></div>
+                <h3>Holy Quran</h3>
+                <p>Quran Reading, Tajweed, Hifz</p>
+                <button class="enroll-btn" onclick="showClassDetails('Holy Quran')">Enroll Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <h2>About Us</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Welcome to Smart Tuition</h3>
+                <p>We are dedicated to providing quality education to students of all ages. Our platform connects learners with expert tutors from around the world, making education accessible and convenient.</p>
+                <br>
+                <p>At Smart Tuition, we believe that every student deserves the best learning experience. Our interactive classes, flexible timings, and personalized approach help students achieve their academic goals.</p>
+                <br>
+                <div class="about-features">
+                    <div class="about-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>1000+ Students Enrolled</span>
+                    </div>
+                    <div class="about-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>50+ Expert Tutors</span>
+                    </div>
+                    <div class="about-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Online Classes Available</span>
+                    </div>
+                    <div class="about-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>24/7 Support Available</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&auto=format&fit=crop&q=60" alt="About Us">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p class="contact-subtitle">Have questions? We'd love to hear from you! Get in touch with us for any inquiries.</p>
+        
+        <div class="contact-container">
+            <div class="contact-card">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Phone</h3>
+                <p>0315-4818508</p>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>shakir690@gmail.com</p>
+            </div>
+            
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Location</h3>
+                <p>Online Education Platform</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Send us a Message</h3>
+            <form onsubmit="sendMessage(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sign In / Login Modal -->
+    <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeSignInModal()">&times;</span>
+            <h2 id="modalTitle">Login</h2>
+            
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="showLoginForm()">Login</button>
+                <button class="tab-btn" onclick="showSignUpForm()">Sign Up</button>
+            </div>
+
+            <div id="loginForm">
+                <form onsubmit="handleLogin(event)">
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="submit-btn">Login</button>
+                </form>
+            </div>
+
+            <div id="signUpForm" style="display: none;">
+                <form onsubmit="handleSignUp(event)">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="submit-btn">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Class Schedule Modal -->
+    <div id="classModal" class="modal">
+        <div class="modal-content schedule-content">
+            <span class="close-btn" onclick="closeClassModal()">&times;</span>
+            <h2 id="courseTitle">Course Name</h2>
+            
+            <div class="schedule-box">
+                <div class="schedule-item">
+                    <i class="far fa-calendar-alt"></i>
+                    <span id="classDay">Monday, Wednesday, Friday</span>
+                </div>
+                <div class="schedule-item">
+                    <i class="far fa-clock"></i>
+                    <span id="classTime">04:00 PM - 05:00 PM</span>
+                </div>
+            </div>
+
+            <p class="tutor-info">Tutor: <span id="tutorName">Mr. John Doe</span></p>
+            
+            <button class="confirm-btn" onclick="confirmEnrollment()">Confirm Enrollment</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 Smart Tuition. All rights reserved.</p>
+            <div class="contact-number">
+                <i class="fas fa-phone-alt"></i>
+                <span>0315-4818508</span>
+            </div>
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/923154818508" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
